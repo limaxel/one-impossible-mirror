@@ -190,3 +190,5 @@
  html:not(.js) .report .contents{display:flex}
  .report:not(:has(.quick-sections)) .mast nav{gap:12px}
 }
+
+.essay .project-link{overflow-wrap:anywhere}
