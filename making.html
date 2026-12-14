@@ -1,0 +1,355 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="author" content="Axel, Hanif, Kenneth and Sherman">
+ <meta name="viewport" content="width=device-width,initial-scale=1">
+ <meta name="referrer" content="no-referrer">
+ <title>One Impossible Mirror — Making the film</title>
+ <meta name="description" content="How a single phone take became three synchronized shorts. A visual report on separating a hand from its reflection, tracking a toothbrush and sending a virtual coin into the room.">
+ <link rel="icon" href="mark.svg" type="image/svg+xml">
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="making.css">
+ <link rel="stylesheet" href="print.css" media="print">
+ <script>document.documentElement.classList.add('js')</script>
+ <script defer src="exhibits.js"></script>
+ <script defer src="report.js"></script>
+</head>
+<body id="top" class="report">
+<a class="skip" href="#idea">Skip to write-up</a>
+<header class="mast">
+ <div class="wrap mast-inner">
+  <a class="brand" href="index.html"><img src="mark.svg" width="39" height="32" alt=""> One Impossible Mirror</a>
+  <button class="navbtn" id="navbtn" aria-expanded="false" aria-controls="nav">Contents <span aria-hidden="true">☰</span></button>
+  <nav id="nav" aria-label="Project">
+   <a href="index.html#watch">← The films</a>
+   <a href="#tests" class="quick">Experiments</a><a href="#context" class="quick">Prior work</a><a href="#team" class="quick">Contributions</a>
+   <a href="One-Impossible-Mirror.pdf" class="nav-cta">Get the PDF <span aria-hidden="true">↓</span></a>
+  </nav>
+ </div>
+</header>
+<main class="paper">
+ <div class="wrap journal">
+  <nav class="contents" aria-label="Write-up sections">
+   <p class="micro">Making the film</p>
+   <a href="#idea">The idea</a>
+   <a href="#separation">Two cutouts</a>
+   <a href="#tests">The gap test</a>
+   <a href="#motion">Tracking motion</a>
+   <a href="#worlds">Art direction</a>
+   <a href="#handoff">Coin &amp; player</a>
+   <a href="#generation">Video generation</a>
+   <a href="#alternatives">A different ending</a>
+   <a href="#context">Prior work</a>
+   <a href="#team">Team &amp; credits</a>
+   <a href="index.html" class="return">← Return to the film</a>
+  </nav>
+  <article class="essay">
+   <section class="leaf opening" id="idea">
+    <h1>One Impossible Mirror</h1>
+    <p class="byline">By Axel, Hanif, Kenneth and Sherman <span>Group 26, UC Berkeley CS180, Fall 2026</span></p>
+    <p class="standfirst">Can the same movement defeat a monster, cook dinner and finish a painting? All three films use the same bathroom take.</p>
+    <figure class="display">
+     <div class="strip four" id="opening-strip">
+      <figure><button class="zoom"><img src="media/beats/1325-phone.webp" width="680" height="850" alt="Kenneth leans forward with the toothbrush hidden on the far side of his body."></button><figcaption>Recording</figcaption></figure>
+      <figure><button class="zoom"><img src="media/beats/1325-battle.webp" width="680" height="850" alt="A critical hit lands on the Plaque King."></button><figcaption>Battle</figcaption></figure>
+      <figure><button class="zoom"><img src="media/beats/1325-kitchen.webp" width="680" height="850" alt="A pan catches falling ingredients."></button><figcaption>Kitchen Chaos</figcaption></figure>
+      <figure><button class="zoom"><img src="media/beats/1325-painter.webp" width="680" height="850" alt="A bucket throws red paint across the canvas."></button><figcaption>Painter</figcaption></figure>
+     </div>
+     <figcaption>Frame 1325, 28.8 seconds in. The shoulder and neck make the same bend. Each reach has a different consequence.</figcaption>
+    </figure>
+    <p class="online"><a class="inklink" href="index.html#watch">Play the three films <span aria-hidden="true">↗</span></a> <a class="inklink" href="index.html#moments">Compare five moments <span aria-hidden="true">↗</span></a></p>
+    <h2>What if copying were the trick?</h2>
+    <p>In November we proposed a silent comedy. Someone smooths their hair while the reflection messes it up. Inspired by the broken mirror in <a href="https://www.bfi.org.uk/features/recipe-marx-brothers-greatest-comedy-duck-soup"><cite>Duck Soup</cite></a>, we planned to combine two performances and test how far we could move the camera before the illusion broke.</p>
+    <p>We realized the reflection could copy him <em>exactly</em> and still do something impossible. Lock the camera, film once and move the world to meet his hand. Now we could switch stories mid-swing without a jump in his pose. We dropped the camera-motion study and revisited the independent reflection in a <a href="#alternatives">separate ending</a>.</p>
+    <h3>One chance to touch the right card</h3>
+    <p>Our first switch worked only after the fight started. The actor still tapped Battle, even when the viewer wanted a kitchen. We gave each story its own beginning by swapping the bottom card with the chosen world. We never had to redirect his finger.</p>
+    <figure class="display menu-row">
+     <div class="strip three">
+      <button class="zoom"><img src="media/beats/864-battle.webp" alt="Bottom slot at contact in Battle." width="680" height="850"></button>
+      <button class="zoom"><img src="media/beats/864-kitchen.webp" alt="Bottom slot at contact in Kitchen Chaos." width="680" height="850"></button>
+      <button class="zoom"><img src="media/beats/864-painter.webp" alt="Bottom slot at contact in Painter." width="680" height="850"></button>
+     </div>
+     <figcaption>Frame 864, left to right. Battle, Kitchen Chaos and Painter. The real finger covers the button while the reflected actor stays behind it. That contact was our first test.</figcaption>
+    </figure>
+   </section>
+   <section class="leaf" id="separation">
+    <h2>His hand has to stay in front</h2>
+    <p>A dark shirt stood out against the tiles. We kept the stronger performance in white. A phone on a tripod recorded about 64 seconds in portrait, including the empty room, Kenneth and his reflection, the toothbrush and a tossed prop. Exposure shifted during the take.</p>
+    <figure class="display">
+     <div class="strip four portrait">
+      <figure><button class="zoom"><img loading="lazy" src="media/s2_glass.jpg" width="540" height="960" alt="Perspective grid aligned with the four corners of the mirror."></button><figcaption>Glass plane</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/s3_P.jpg" width="540" height="960" alt="Pink highlights the real arm in front of the pane."></button><figcaption>Physical arm — P</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/s4_R.jpg" width="540" height="960" alt="Green highlights the reflected person inside the pane."></button><figcaption>Reflection — R</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/s5_plate.jpg" width="540" height="960" alt="The empty bathroom reconstructed inside the glass."></button><figcaption>Clean plate</figcaption></figure>
+     </div>
+     <figcaption>At the tap, we need to keep two images of one person. The empty plate estimates the tiles and curtain that should be visible behind the reflection.</figcaption>
+    </figure>
+    <h3>Place a menu on a tilted plane</h3>
+    <p>Four mirror corners marked by an AI assistant define a <a href="https://docs.opencv.org/4.x/da/d54/group__imgproc__transform.html">homography</a> <i>H</i> from a 960 × 1920 menu into the cropped image. We warp the artwork forward and map 23 AI-labeled fingertip positions back with <i>H</i><sup>−1</sup> to animate the hover. The tap at frame 864 and BEGIN at 943 are scripted. We place props in image coordinates.</p>
+    <p>Phase correlation of a lamp patch gave a median shift of 0.09 px over 47 samples. This checks camera stability. Corner placement is less certain. The strongest nearby top edge lay a median 5.5 px from the marked line, possibly on the bevel.</p>
+    <h3>Separate the two people</h3>
+    <p>We ran pretrained <a href="https://github.com/facebookresearch/sam2">SAM 2.1 Hiera-L</a> on separate crops for the physical foreground and reflection. Arms, sleeve and head could have separate prompts. Across four video windows the saved inputs contain <strong>407 points and 26 boxes on 50 distinct frames</strong>. An AI assistant placed the prompts on stills. The tracker carries them through time.</p>
+    <h3>Recover the edge</h3>
+    <p>We aligned the median of 29 empty frames with an affine transform and matched exposure away from the actors. A <a href="https://www.csd.uwo.ca/~yboykov/Papers/iccv01.pdf">graph cut</a> balances the tracker’s foreground evidence, change relative to background noise and the cost of cutting across neighboring pixels. Weakening edges already on the plate helps keep grout lines out of sleeves.</p>
+    <p>A narrow band of uncertain pixels goes to <a href="https://arxiv.org/abs/2305.15272">ViTMatte</a> for soft opacity. We smooth near-stationary regions over neighboring frames and give the real person priority in overlaps. For mixed edge pixels, we estimate foreground color <i>F</i> from the recorded image <i>I</i>, plate <i>B</i> and opacity α, limiting it to plausible nearby colors. Then we blend it over a new world <i>V</i>.</p>
+    <p class="formula"><span>F ≈ (I − (1 − α)B) / max(α, 0.05)</span> <span>C = αF + (1 − α)V</span></p>
+    <p class="note">We dress reflection R and draw the menu over it at opacity scaled by 1 − P. Light can still reach the real arm. We composite in the phone’s HLG signal, converting artwork on input and video for SDR delivery.</p>
+    <p class="online"><a href="index.html#layers" class="inklink">Try removing either layer ↗</a></p>
+   </section>
+   <section class="leaf" id="tests">
+    <h2>Where did the gap go?</h2>
+    <p>When his elbow lifts, a sliver of the new world should show between his arm and his ribs. Instead, scraps of bathroom came along with the recolored shirt. We tried a different tracker. Then we looked one step earlier and found the opening was already there.</p>
+    <p>To remove little notches from white cloth we had applied a 19 × 19 morphological close. It also bridged genuine gaps. We limited the fill to places supported by SAM 2.1, then corrected one particularly blurry sleeve locally.</p>
+    <figure class="display gap-study">
+     <div class="pick-gap online">
+      <label for="case">Inspect a frame</label>
+      <select id="case">
+       <option value="1128" selected>1128 (A gap restored)</option>
+       <option value="1253">1253 (A remaining loss)</option>
+       <option value="1284">1284 (Local correction)</option>
+       <option>1101</option><option>1124</option><option>1147</option><option>1258</option><option>1260</option><option>1302</option><option>1344</option>
+      </select>
+     </div>
+     <div class="gap-plots">
+      <figure><img src="media/gaps/1128-phone.webp" alt="A sliver of tile separates an arm and shirt." width="180" height="180"><figcaption>Recording <span>1128</span></figcaption></figure>
+      <figure><img src="media/gaps/1128-sam2_full.svg" alt="SAM 2.1 leaves the gap open." width="180" height="180"><figcaption>SAM 2.1 <span>0.824</span></figcaption></figure>
+      <figure><img src="media/gaps/1128-earlier.svg" alt="Earlier cleanup closes the opening." width="180" height="180"><figcaption>Earlier <span>0.000</span></figcaption></figure>
+      <figure><img src="media/gaps/1128-gate_alone.svg" alt="Limited filling restores the opening." width="180" height="180"><figcaption>Limited fill <span>0.830</span></figcaption></figure>
+      <figure><img src="media/gaps/1128-final.svg" alt="Final mask with the opening restored." width="180" height="180"><figcaption>Final <span>0.830</span></figcaption></figure>
+     </div>
+     <figcaption><strong>White is the actor. Dark is background. Gold is the AI trace.</strong> <span id="gap-desc" aria-live="polite">Frame 1128. The original cleanup filled the entire opening. Restricting the fill recovers most of it.</span></figcaption>
+    </figure>
+    <h3>How we scored it</h3>
+    <p>We compared predicted background (reflection opacity below 0.5) with <strong>ten selected gap outlines traced by an AI assistant</strong>. Two are ambiguous. No frame had a tracker prompt, but one received a local fix. No independent human outlines are available.</p>
+    <table>
+     <caption>Mean local gap overlap. Higher IoU is better.</caption>
+     <thead><tr><th scope="col">Method</th><th scope="col">IoU</th><th scope="col">Gap filled</th><th scope="col">Ring lost</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">Plate difference</th><td>0.617</td><td>26.0%</td><td>10.5%</td></tr>
+      <tr><th scope="row">SAM 2.1 alone</th><td>0.770</td><td>15.7%</td><td>3.9%</td></tr>
+      <tr><th scope="row">SAM 3 alone</th><td>0.762</td><td>18.7%</td><td>2.7%</td></tr>
+      <tr><th scope="row">Matte before cleanup</th><td>0.732</td><td>23.6%</td><td>1.6%</td></tr>
+      <tr><th scope="row">Earlier cleanup</th><td>0.148</td><td>85.1%</td><td>0.1%</td></tr>
+      <tr><th scope="row">Limited fill alone</th><td>0.706</td><td>27.6%</td><td>1.0%</td></tr>
+      <tr><th scope="row">Final cleanup</th><td>0.751</td><td>22.2%</td><td>1.6%</td></tr>
+     </tbody>
+    </table>
+    <p class="note">IoU divides intersection area by union area, then we average across frames. We look for the opening inside a box and within 12 px of the trace. “Gap filled” is the fraction of traced background labeled actor. “Ring lost” assumes the surrounding band is body. This cannot measure full-body accuracy.</p>
+    <p><strong>Raw SAM 2.1 has the highest gap score.</strong> The final mask sacrifices some opening to keep more of the surrounding band. Frame 1284 accounts for the entire measured gain from limited fill to final cleanup. A marked polygon lets the tracker constrain that sleeve. Without that frame, both score 0.736, versus 0.757 for SAM 2.1 and 0.769 before cleanup.</p>
+    <p class="online"><a class="inklink" href="media/gap-scores.csv" download>Download gap scores (CSV) <span aria-hidden="true">↓</span></a></p>
+    <!-- Static cases -->
+    <div class="checksheet print-only">
+    <h2>Two ambiguous edges</h2>
+    <p>In both crops, the opening is hard to trace. Gold shows the AI reference outline. White is actor and dark is background. Each score measures local overlap with the outline.</p>
+    <figure class="display gap-study"><div class="gap-plots"><figure><img width="180" height="180" loading="lazy" src="media/gaps/1253-phone.webp" alt="Recording at frame 1253"><figcaption>Recording <span>1253</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1253-sam2_full.svg" alt="SAM 2.1 at frame 1253"><figcaption>SAM 2.1 <span>0.537</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1253-earlier.svg" alt="Earlier at frame 1253"><figcaption>Earlier <span>0.000</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1253-gate_alone.svg" alt="Limited fill at frame 1253"><figcaption>Limited fill <span>0.499</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1253-final.svg" alt="Final at frame 1253"><figcaption>Final <span>0.499</span></figcaption></figure></div><figcaption>Frame 1253. The shoulder almost matches the tile. Even the final cleanup leaves less than half the union in common with the trace.</figcaption></figure>
+    <figure class="display gap-study"><div class="gap-plots"><figure><img width="180" height="180" loading="lazy" src="media/gaps/1284-phone.webp" alt="Recording at frame 1284"><figcaption>Recording <span>1284</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1284-sam2_full.svg" alt="SAM 2.1 at frame 1284"><figcaption>SAM 2.1 <span>0.884</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1284-earlier.svg" alt="Earlier at frame 1284"><figcaption>Earlier <span>0.083</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1284-gate_alone.svg" alt="Limited fill at frame 1284"><figcaption>Limited fill <span>0.433</span></figcaption></figure><figure><img width="180" height="180" loading="lazy" src="media/gaps/1284-final.svg" alt="Final at frame 1284"><figcaption>Final <span>0.886</span></figcaption></figure></div><figcaption>Frame 1284. Motion blur obscures the sleeve. Only this example gets the extra local correction that separates the last two columns.</figcaption></figure>
+    </div>
+    <!-- Static cases end -->
+    <details class="method">
+     <summary>Robustness checks and sampling limits</summary>
+     <div>
+      <p>The historical evaluator clips predictions to the box. Four outlines extend beyond it by 67 pixels in total. Clipping both sides changes the mean from 0.770 to 0.775 for SAM 2.1 and from 0.751 to 0.757 for final cleanup. The ranking holds.</p>
+      <p>We ran both trackers on 350 frames with the same crops, 57 points and 11 boxes on 11 frames, chosen while tuning 2.1. Using only the first prompt frame, mean IoU on the ten gaps was 0.768 for 2.1 and 0.722 for <a href="https://github.com/facebookresearch/sam3">SAM 3</a>. This small test did not justify changing trackers.</p>
+      <p>Plate difference flags a blurred channel change above 18 of 255, then opens and closes the mask. It treats all foreground as reflection. The plate already uses actor masks for exposure fitting. A 7.5% median miss over 50 frames uses our own eroded reflection core as the reference and cannot establish true torso loss.</p>
+      <p>Over 617 frames, the median number of upper-mask pixels disagreeing with both neighbors in time rose from 21 to 26. A moving edge can do that too. We cannot infer a visible flicker improvement.</p>
+     </div>
+    </details>
+   </section>
+   <section class="leaf" id="motion">
+    <h2>The toothbrush vanishes</h2>
+    <p>The toothbrush blurs and disappears behind Kenneth’s back during the final reach. Our early detector could latch onto his elbow. For visible poses we switched to grip and direction estimates from AI readings of enlarged frames.</p>
+    <figure class="display moving instrument">
+     <video aria-label="Silent tracking diagnostic. The green line on the middle image aligns with the virtual prop at right." src="media/brush_diag.mp4" preload="none" loading="lazy" width="1080" height="706" poster="media/still-brush_diag.webp" controls playsinline muted></video>
+     <img class="print-only" alt="Tracked grip drawn on the phone image, next to the attached virtual prop." src="media/still-brush_diag.webp" width="1080" height="706">
+     <figcaption>Recording, saved track and rendered Battle prop. The lower row enlarges the grip. Watch the axis through his fist, since the virtual prop is longer than the brush. <span class="online">Silent clip.</span></figcaption>
+    </figure>
+    <p>For short visible intervals we follow small patches around the grip with <a href="https://www.ri.cmu.edu/publications/an-iterative-image-registration-technique-with-an-application-to-stereo-vision-ijcai/">Lucas–Kanade optical flow</a>. A feature should return near its start when tracked backwards. We combine the surviving movements, pin accumulated drift to the neighboring readings and fall back to a straight line when tracking fails. The angle is interpolated separately.</p>
+    <figure class="display track-strip" aria-labelledby="track-info">
+     <img width="798" height="44" alt="Most direct readings and optical flow occur in the first part of the track. Estimates dominate during the final reach." src="media/track.svg">
+     <div class="key"><span>80 readings</span><span>111 flow</span><span>19 linear</span><span>189 estimated</span></div>
+     <figcaption id="track-info">The 399 frames from 1032 to 1430, left to right. Of the 189 estimates, 78 also use torso motion. The peak reach at frame 1319 is estimated.</figcaption>
+    </figure>
+    <h3>What helped on the visible frames?</h3>
+    <table>
+     <caption>Median discrepancy on 19 readable poses between the original readings</caption>
+     <thead><tr><th scope="col">Track</th><th scope="col">Angle</th><th scope="col">Tip to axis</th></tr></thead>
+     <tbody>
+      <tr><th scope="row">Early art direction</th><td>51.1°</td><td>37.5 px</td></tr>
+      <tr><th scope="row">Measured keys + straight lines</th><td>2.5°</td><td>2.0 px</td></tr>
+      <tr><th scope="row">Measured keys + flow</th><td>2.5°</td><td>1.4 px</td></tr>
+     </tbody>
+    </table>
+    <p>The readings account for the angle improvement. Flow adjusts <em>position</em>. Removing each of 36 grip readings in turn, flow cut median error at the omitted grip from 8.3 to 4.7 px, improving 25 cases.</p>
+    <p class="note">The same AI assistant read the keys and the separate test frames. One of 20 test frames in 1050–1197 lacked a readable tip. Tip distance is perpendicular to the infinite axis at 1080-pixel image width. It cannot measure length, hidden poses or whether a viewer believes the effect.</p>
+   </section>
+   <section class="leaf" id="worlds">
+    <h2>What should a swing leave behind?</h2>
+    <p>The costume tells us who he is. Each swing has to tell us what he’s doing, even with the sound off.</p>
+    <figure class="display stages">
+     <div class="strip three">
+      <figure><button class="zoom"><img loading="lazy" src="media/set-arena.webp" alt="An empty, torchlit stone arena with hanging red banners." width="520" height="1316"></button><figcaption>Damage</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/set-kitchen.webp" alt="A green-tiled kitchen with hanging pans, worktops and a hood." width="520" height="1316"></button><figcaption>Ingredients</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/set-studio.webp" alt="A blank canvas lit from above in the studio." width="520" height="1316"></button><figcaption>Paint</figcaption></figure>
+     </div>
+     <figcaption>The empty sets, cropped here. Python scripts in Blender built the rooms. The compositing code adds the reflection, costumes, props, light and lettering.</figcaption>
+    </figure>
+    <p><strong>Battle.</strong> Kenneth looks back just as the Plaque King looms over him. A health bar counts down with each hit. We recolored the shirt while keeping the shading of its folds.</p>
+    <p><strong>Kitchen Chaos.</strong> A flare explains his lean away. For the catch we work backwards. We choose when each piece lands, look up where the pan will be and draw the fall to meet it. A smoothed estimate of dark hair in the reflection anchors the hat. The finished dish still floats beside him.</p>
+    <details class="method online catch-study">
+     <summary>How can he catch all 29 pieces?</summary>
+     <div>
+      <div class="strip three">
+       <figure><button class="zoom"><img src="media/pan-1314.webp" width="618" height="716" loading="lazy" alt="Bright cubes fly in from above while the pan is still turning."></button><figcaption>1314 (Falling)</figcaption></figure>
+       <figure><button class="zoom"><img src="media/pan-1327.webp" width="618" height="716" loading="lazy" alt="A flare subsides and the pan is part full."></button><figcaption>1327 — 10/29</figcaption></figure>
+       <figure><button class="zoom"><img src="media/pan-1337.webp" width="618" height="716" loading="lazy" alt="All the pieces are in the pan."></button><figcaption>1337 — 29/29</figcaption></figure>
+      </div>
+      <p>The hand is hidden. Its estimated position and direction place the pan. The script assigns landing times from frame 1322 to 1337, then shuffles them across the 29 pieces. Each vegetable contributes six pieces and the salmon contributes five.</p>
+      <p>For each piece, start near the future center of the pan. Go back <i>u</i> frames and draw the piece 1.3<i>u</i><sup>2</sup> pixels higher in the working image, with a sideways offset that shrinks as it falls. Ten frames before landing it is 130 pixels above its target. The counter reports scheduled arrivals. There is no collision detector. The pieces leaving the picture and those falling back are two separately drawn paths.</p>
+     </div>
+    </details>
+    <p><strong>Painter.</strong> Each stroke stays on the canvas. The virtual brush tip sets the path. Faster sweeps throw droplets ahead. Our first bucket floated over Kenneth’s back. We moved it behind his torso. An arc of paint from the rim suggests the hidden hand.</p>
+    <div class="twins">
+     <figure class="moving">
+      <video aria-label="Silent comparison of the conductor and fruit-slicing prototypes" width="1080" height="818" src="media/outtakes.mp4" controls playsinline muted preload="none" loading="lazy" poster="media/still-outtakes.webp"></video>
+      <img class="print-only" src="media/still-outtakes.webp" width="1080" height="818" alt="Floating instruments and a sliced watermelon behind the actor.">
+      <figcaption><strong>Two worlds we dropped.</strong> Left, Orchestra depends on hearing a downbeat. Right, Fruit Slice makes the swing obvious. Its slicing became the start of a meal. <span class="online">Silent, matched frames.</span></figcaption>
+     </figure>
+     <figure class="moving">
+      <video aria-label="Two silent versions of the bucket throw, the earlier one on the left and final one on the right" width="1066" height="948" src="media/bucket_v2_v3.mp4" controls playsinline muted preload="none" loading="lazy" poster="media/still-bucket_v2_v3.webp"></video>
+      <img class="print-only" src="media/still-bucket_v2_v3.webp" width="1066" height="948" alt="An earlier bucket covers his back. In the new version the body hides it.">
+      <figcaption><strong>Same throw, opposite depth.</strong> On the left, a red bucket covers the shirt. On the right his body hides most of it. <span class="online">Silent, matched frames.</span></figcaption>
+     </figure>
+    </div>
+    <h3>What carries over to a new world</h3>
+    <p>We reused the take, masks, plate, corners, taps and brush track. Twelve source files and four tracking and configuration files match the earlier Battle package byte for byte. Branch code still changes the menu at runtime. Each theme needs its own set, props, depth choices, cues and sound. We time events by frame. No software decides what a gesture means.</p>
+   </section>
+   <section class="leaf" id="handoff">
+    <h2>The coin crosses twice</h2>
+    <p>The glass bulges at frame 1395. Fourteen frames later the token becomes a real coin.</p>
+    <figure class="display coin-series">
+     <div class="strip four">
+      <figure><button class="zoom"><img loading="lazy" src="media/coin/1395.webp" width="1080" height="1380" alt="At 1395 a gold token presses on the glass in Battle."></button><figcaption>1395 (Glass)</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/coin/1403.webp" width="1080" height="1380" alt="At 1403 a faint incoming prop high on the right in the phone picture has been replaced by a token on a different path."><span aria-hidden="true"></span></button><figcaption>1403 (Erase)</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/coin/1408.webp" width="1080" height="1380" alt="At 1408 a virtual coin low in the frame almost matches the real trajectory."><span aria-hidden="true"></span></button><figcaption>1408 (Virtual)</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" src="media/coin/1409.webp" width="1080" height="1380" alt="At 1409 a dark blur falls below the mirror in both pictures."><span aria-hidden="true"></span></button><figcaption>1409 (Real)</figcaption></figure>
+     </div>
+     <figcaption>Left in each pair, the phone. Right, Battle. Rings mark the two paths. At 1409 the same streak falls in both images while the arena is still visible. <a class="online" href="index.html#coin">Step through 20 frames with guides.</a></figcaption>
+    </figure>
+    <p>A real prop entered from the right. For frames 1400–1408 we covered that entrance with a feathered patch, taking the median of nearby frames where the coin had moved clear. The fixed camera made this possible. A rendered token rises from the monster, the plate of food or the framed canvas. The pane bulges, rings spread, and a full-frame sprite with a shadow and its own reflection follows an authored arc toward the recorded path.</p>
+    <p>The prop takes over at 1409. The floor cue at 1412 clears the glass. Before compression, the three pictures match from 1414. Light also reaches the room. In one Battle frame (1300, before compression), 52.6% of pixels outside a nine-pixel buffer around the glass change by more than four of 255 levels in at least one channel.</p>
+    <h3 id="playback">How the switch keeps time</h3>
+    <p>Each 45.5-second edit uses 1,364 frames at 30,000/1,001 fps. Add 462 to the output frame (starting at zero) to find the recording index. Animation has its own clock. Kenneth stays at recorded speed.</p>
+    <table class="times">
+     <caption>What the viewer can change in single-world playback</caption>
+     <thead><tr><th scope="col">Seconds</th><th scope="col">Frames</th><th scope="col">Choice</th></tr></thead>
+     <tbody>
+      <tr><td>0–10.1</td><td>462–765</td><td>Choose during a shared opening.</td></tr>
+      <tr><td>10.1–19.9</td><td>766–1057</td><td>Hold for both taps and the costume change.</td></tr>
+      <tr><td>19.9–29.3</td><td>1058–1338</td><td>Switch during the action.</td></tr>
+      <tr><td>29.3–31.8</td><td>1339–1413</td><td>Hold through the payoff and the coin.</td></tr>
+      <tr><td>31.8–45.5</td><td>1414–1825</td><td>Choose the next story during the pickup.</td></tr>
+     </tbody>
+    </table>
+    <p>We pack three views side by side in one H.264 file. You can show one third or all three. On phones, a second file crops the comparison to the mirrors. Web Audio crossfades tracks in 30 ms at the same point. Network stalls and speaker delay are still possible.</p>
+    <p class="note">We scripted the music and effects over edited room sound. The player reduces Battle’s louder middle section by 9.5 dB where supported. Standalone files preserve the original mixes. The two opening glitches show Battle in every version because they precede the branch.</p>
+    <p class="preview-note">In the silent preview the panes cut from the phone recording to Battle, Kitchen Chaos and Painter at frames 1035, 1040 and 1045. The worlds appear in sequence while Kenneth stays in sync.</p>
+    <p class="online"><a class="inklink" href="media/branch.json" download>Download the frame map (JSON) <span aria-hidden="true">↓</span></a></p>
+   </section>
+   <section class="leaf" id="generation">
+    <h2>What could a video model keep?</h2>
+    <p>The easy part to recognize in a generated arena is the stonework. The hard part is whether Kenneth still taps the glass on time. We tested a local <a href="https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B-diffusers">Wan 2.1 VACE 1.3B</a> video editor with two seeds per condition on the same tap. We used the model for comparison. The three films use programmed scenery and the recorded actor.</p>
+    <figure class="display">
+     <div class="strip five runs">
+      <figure><button class="zoom"><img loading="lazy" width="300" height="396" src="media/input-G1.webp" alt="Recorded actor in a white shirt reaches to touch his own fingertip."></button><figcaption>Phone</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" width="300" height="396" src="media/run-G1-0.webp" alt="A different young man now stands to one side of the arena."></button><figcaption>Pane — 0</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" width="300" height="396" src="media/run-G1-1.webp" alt="A translucent shirt appears without a head."></button><figcaption>Pane — 1</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" width="300" height="396" src="media/run-G2-0.webp" alt="A recognizable actor has bright fringes around his head and sleeve."></button><figcaption>Protected — 0</figcaption></figure>
+      <figure><button class="zoom"><img loading="lazy" width="300" height="396" src="media/run-G2-1.webp" alt="The pointing hand remains, with bright areas around the fingers."></button><figcaption>Protected — 1</figcaption></figure>
+     </div>
+     <figcaption>Frame 865, one frame after contact. The four outputs use the same arena reference. Numbers identify seeds. The right two already receive our person masks.</figcaption>
+    </figure>
+    <h3>Let it repaint the pane</h3>
+    <p>We asked for a torchlit arena with the reflection matching the pointing arm. Both runs produced recognizable scenery. One changed the face and pose. The other left a translucent body with no head. A generic pointing pose replaced the taps and small head turns.</p>
+    <h3>Protect the two people</h3>
+    <p>We excluded both masks, expanded by six pixels on each side at the original resolution, and asked for the arena behind the person. The recorded motion survives much better. A white fringe follows the body. The prompt also changed, so this comparison cannot isolate the benefit of the masks.</p>
+    <figure class="display moving wide-video">
+     <video src="media/gen_clip.mp4" controls muted playsinline preload="none" loading="lazy" width="1800" height="560" poster="media/still-gen_clip.webp" aria-label="Silent simultaneous playback of the input, earlier Battle edit and all four tap generations"></video>
+     <img class="print-only" src="media/still-gen_clip.webp" alt="Recorded tap, our earlier Battle edit and all four model variants." width="1800" height="560">
+     <figcaption>From left, the input, an earlier Battle edit and the four model outputs in the order above. <span class="online">Silent, shown twice. Use full screen to inspect the hand.</span></figcaption>
+    </figure>
+    <p class="note">Each run used 33 frames at 480 × 832 and 25 diffusion steps. We sampled every other source frame, about 15 fps, from 835–899. The fifth run tested <a href="#alternatives">a different movement</a>. Five recorded run times total 28,362 seconds, about 7.9 hours on a 24 GB M3 laptop, excluding setup and a five-frame smoke test. The project protocol specified inputs, settings and attempts in advance.</p>
+    <p>These are visual judgments on short clips from one model. Pixels also changed outside its requested region. The protected and whole-pane conditions leave different areas to compare. Without an isolated encoding control, we cannot say how much of that change came from compression.</p>
+   </section>
+   <section class="leaf" id="alternatives">
+    <h2>A reflection that looks back</h2>
+    <p>As Kenneth bends down to pick up the coin, could his reflection stay upright? We tried two things. One reorders movements we already filmed. The other asks for a new action.</p>
+    <figure class="moving display ending">
+     <video controls muted playsinline preload="none" loading="lazy" width="1080" height="960" src="media/poc_side.mp4" poster="media/still-poc_side.webp" aria-label="The recorded figure bends while the edited mirror looks up and returns to the warrior costume"></video>
+     <img class="print-only" src="media/still-poc_side.webp" width="1080" height="960" alt="The original reflection follows the actor on the left. In the alternative on the right, the warrior faces us.">
+     <figcaption>Left, the recording. Right, our separate retimed edit. The view outside the glass stays on the pickup. <span class="online">Silent. <a href="index.html#disobey">See the film-page comparison.</a></span></figcaption>
+    </figure>
+    <h3>Borrow a movement</h3>
+    <p>In frames 1664–1711, the reflection runs back from 1664 to 1617. He had been lowering his head, so now he raises it. At 1712 a disturbance in the glass hides the switch to a forward sequence beginning at frame 1062. The earlier warrior returns against the empty bathroom plate. The motion is his, from a different moment.</p>
+    <div class="beside">
+     <figure class="moving">
+      <video controls playsinline muted preload="none" loading="lazy" width="1080" height="666" src="media/gen_clip_g3.mp4" poster="media/still-gen_clip_g3.webp" aria-label="Silent three-way comparison. At right the generated actor bends instead of waving."></video>
+      <div class="print-only wave-pair">
+       <img src="media/input-G3.webp" width="300" height="396" loading="lazy" alt="Kenneth bends, facing down.">
+       <img src="media/run-G3-0.webp" width="300" height="396" loading="lazy" alt="The generated figure looks forward but still bends.">
+      </div>
+      <figcaption><span class="online">The pickup, the retimed reflection and the attempted wave. Silent, shown twice. Enlarge frame 1710 in the <a href="media/input-G3.webp">input</a> or the <a href="media/run-G3-0.webp">generated clip</a>.</span><span class="print-only">Frame 1710. Left, the recording. Right, the attempted wave.</span></figcaption>
+     </figure>
+     <div>
+      <h3>Ask for a wave</h3>
+      <p>With frame 1640 as a reference, we masked the reflection and some of the room. We asked for an upright figure waving at us. The figure briefly faces us but still bends. The fixtures change shape. We saw no wave.</p>
+     </div>
+    </div>
+    <p class="note">Same model and settings, seed 0, every other frame from 1664–1728. Inventing a wave asks more than borrowing a glance.</p>
+    <p>Neither version made the films. Once Kenneth bends to collect the reward, we wanted the mirror to seem ordinary again.</p>
+   </section>
+   <section class="leaf" id="context">
+    <h2>Three traditions behind the mirror</h2>
+    <h3>Cut between parallel stories</h3>
+    <p>In Daniel Wolfe’s <cite>The Other Side</cite> for Honda (2014), a key press flips between a father’s daytime drive and his nighttime double life. <a href="https://www.fcp.co/final-cut-pro/articles/1538-how-honda-s-interactive-commercial-the-other-side-was-edited-in-final-cut-pro-x">Editor Thomas Grove Carter describes</a> aligning separately photographed material. The delight is how well the two actions line up. Here the shoulder and fingers already match because they come from one image sequence. The challenge is giving the same reach a convincing reason to happen three times.</p>
+    <h3>Let mirrors answer back</h3>
+    <p>The actors in <cite>Duck Soup</cite> have to maintain the illusion of a reflection with their bodies. Shane Cooper’s <a href="https://zkm.de/en/artwork/reflection"><cite>Reflection</cite></a> uses a library of previous visitors to mimic somebody in front of a projection. For our retimed ending we chose one earlier movement by the same actor.</p>
+    <p>The <a href="https://www.cs.cit.tum.de/camp/projects/2015/magic-mirror-for-anatomy-learning/">Technical University of Munich’s Magic Mirror</a> uses Kinect body tracking and a screen for live anatomy visualization. Our glass is already inside the recorded picture. A real arm can cover the very place a button should go.</p>
+    <figure class="display origin">
+     <button class="zoom"><img src="media/h_v04.jpg" loading="lazy" width="1200" height="746" alt="Early door-mirror test. The middle picture replaces the full pane. The right picture keeps the reflection but also a chunk of doorway."></button>
+     <figcaption>Early single-frame experiment on another take. From left, the original, a full pane replacement and a first attempt at keeping the reflection. The background around the head came along too.</figcaption>
+    </figure>
+    <h3>Separate a person from their effects</h3>
+    <p><a href="https://arxiv.org/abs/2105.06993">Lu and colleagues’ <cite>Omnimatte</cite></a> associates objects with effects such as shadows and reflections. Their <a href="https://research.google/pubs/layered-neural-rendering-for-retiming-people-in-video/">work on retiming people</a> shows how learned layers allow independent edits in time. We need the two images of the same person separately addressable so that a menu can go between them. Prompted masks, a plate and authored depth rules suffice on this take.</p>
+    <p>The empty view echoes <a href="https://arxiv.org/abs/2004.00626">Sengupta and colleagues’ <cite>Background Matting</cite></a>. Attenuating edges that also occur on the empty plate follows <a href="https://www.microsoft.com/en-us/research/publication/background-cut/">Sun and colleagues’ <cite>Background Cut</cite></a>. Our implementation combines those ideas with pretrained tracking, a graph cut and a narrow-band matte. We claim the directed film and its integration of these techniques. The underlying methods have a substantial history.</p>
+   </section>
+   <section class="leaf" id="team">
+    <h2>Who did what</h2>
+    <p><strong>Axel, Hanif, Kenneth and Sherman</strong> share equal credit. We conceived, filmed and directed <cite>One Impossible Mirror</cite>. Hanif operated the camera. Kenneth appears in the final take, and Sherman performed the earlier take in blue.</p>
+    <p>We staged the taps and the coin toss, then compared the takes. Kenneth’s white shirt was harder to separate from the tiles, but his performance sold the illusion. We chose that take, built three stories around its timing and cut the extra glance so the mirror would feel ordinary again.</p>
+    <h3>AI-assisted development</h3>
+    <p>We used AI coding agents throughout the project. They wrote most of the code and helped with procedural graphics, experiments, documentation and the website. We refined prompts, reviewed the results of each iteration and made the creative and technical decisions that shaped the films.</p>
+    <h3>Scope and next test</h3>
+    <p>We proposed the mirror in November. By early December we had tried several mirrors, made the white-shirt film and built three complete edits and a separate ending. The setup used a tripod, a phone, a toothbrush, a coin and a 24 GB M3 laptop. A second world was feasible because the take stayed fixed. The result still depends on a clean view of the empty room, per-shot corrections and event timing. Fine edge errors remain at the sleeves and sandals.</p>
+    <p>We have no viewer-comprehension or independent tracing results. Our smallest next test is to show Battle once, with sound and no introduction. Ask what happened, which side of the menu the hand was on, and where the coin came from. If the ending is unclear, revisit its timing before adding another world.</p>
+    <p>A separate 12-crop task is ready for independent tracers to mark hair, arm gaps, fast motion and the hand in front of the pane. We would first compare tracers with one another. On a second take we would time how long it takes to place a new menu, then check fingertip contact before rebuilding the stories.</p>
+    <h3>Tools and assets</h3>
+    <ul class="sources">
+     <li>The team recorded the performances and room sound. Python, OpenCV, Blender and FFmpeg support the production. Scripts generated the scenes, graphics, effects and scores in the released films. The silent Orchestra excerpt omits its earlier sampled score.</li>
+     <li>Materials and lighting use <a href="https://polyhaven.com/license">Poly Haven assets (CC0)</a>. The original Orchestra study also used VS Chamber Orchestra 2 Community Edition by Versilian Studios / Sam Gossner and Ivy Audio / Simon Dalzell.</li>
+     <li>We trained no new models. Pretrained tools include <a href="https://github.com/facebookresearch/sam2">Meta SAM 2.1 Hiera-L</a> and <a href="https://huggingface.co/hustvl/vitmatte-small-composition-1k">ViTMatte-small Composition-1k</a>. <a href="https://github.com/facebookresearch/sam3">SAM 3</a> and <a href="https://huggingface.co/Wan-AI/Wan2.1-VACE-1.3B-diffusers">Wan 2.1 VACE 1.3B</a> appear only in comparisons.</li>
+     <li>The films use <a href="fonts/Cinzel-OFL.txt">Cinzel</a>. The report uses <a href="fonts/SourceSerif4-OFL.txt">Source Serif 4</a> and <a href="fonts/IBMPlexMono-OFL.txt">IBM Plex Mono</a> under the SIL Open Font License. <a href="fonts/Lucide-ISC.txt">Lucide icons</a> are licensed under ISC.</li>
+    </ul>
+    <div class="online finish"><a href="index.html#watch">← Back to the film</a> <a href="One-Impossible-Mirror.pdf">Download this report ↓</a></div>
+   </section>
+  </article>
+ </div>
+</main>
+<footer class="foot"><div class="wrap">
+ <p>One Impossible Mirror <span>UC Berkeley CS180, Fall 2026</span></p>
+ <p>Axel, Hanif, Kenneth and Sherman</p>
+ <a href="#top">Back to top ↑</a>
+</div></footer>
+<dialog id="lb" aria-label="Enlarged still"><form method="dialog"><button aria-label="Close enlarged still">×</button></form><img id="lbimg" src="mark.svg" alt=""><p id="lbtext"></p></dialog>
+</body>
+</html>

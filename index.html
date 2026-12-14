@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+ <meta charset="utf-8">
+ <meta name="author" content="Axel, Hanif, Kenneth and Sherman">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>One Impossible Mirror — An interactive short film</title>
+ <meta name="description" content="One phone recording, three stories. Switch worlds mid-swing, peel apart a real hand and its reflection, and find the frame where a virtual coin becomes real.">
+ <meta name="theme-color" content="#fcf8ec">
+ <meta name="referrer" content="no-referrer">
+ <link rel="icon" href="mark.svg" type="image/svg+xml">
+ <link rel="preload" as="image" href="media/fold.webp" fetchpriority="high">
+ <link rel="stylesheet" href="style.css">
+ <link rel="stylesheet" href="player.css">
+ <script>document.documentElement.classList.add('js')</script>
+ <script defer src="player.js"></script>
+ <script defer src="preview.js"></script>
+ <script defer src="exhibits.js"></script>
+</head>
+<body id="top">
+<a class="skip" href="#watch">Skip to the film</a>
+<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" style="display:none"><!-- Lucide icons v1.87.0, ISC licence (fonts/Lucide-ISC.txt) --><symbol id="i-play" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" /></symbol><symbol id="i-pause" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="3" width="5" height="18" rx="1" /> <rect x="5" y="3" width="5" height="18" rx="1" /></symbol><symbol id="i-rotate-ccw" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8" /> <path d="M3 3v5h5" /></symbol><symbol id="i-maximize-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 3h6v6" /> <path d="m21 3-7 7" /> <path d="m3 21 7-7" /> <path d="M9 21H3v-6" /></symbol><symbol id="i-minimize-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m14 10 7-7" /> <path d="M20 10h-6V4" /> <path d="m3 21 7-7" /> <path d="M4 14h6v6" /></symbol><symbol id="i-volume-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.702a.705.705 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.705.705 0 0 0 11 19.298z" /> <path d="M16 9a5 5 0 0 1 0 6" /> <path d="M19.364 18.364a9 9 0 0 0 0-12.728" /></symbol><symbol id="i-volume-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 4.702a.7.7 0 0 0-1.203-.498L6.413 7.587A1.4 1.4 0 0 1 5.416 8H3a1 1 0 0 0-1 1v6a1 1 0 0 0 1 1h2.416a1.4 1.4 0 0 1 .997.413l3.383 3.384A.7.7 0 0 0 11 19.298z" /> <path d="m16.5 14.5 5-5" /> <path d="m16.5 9.5 5 5" /></symbol><symbol id="i-skip-forward" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4v16" /> <path d="M6.029 4.285A2 2 0 0 0 3 6v12a2 2 0 0 0 3.029 1.715l9.997-5.998a2 2 0 0 0 .003-3.432z" /></symbol><symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 10 0v4" /></symbol><symbol id="i-lock-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2" /> <path d="M7 11V7a5 5 0 0 1 9.9-1" /></symbol><symbol id="i-columns-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /> <path d="M9 3v18" /> <path d="M15 3v18" /></symbol><symbol id="i-square" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="18" x="3" y="3" rx="2" /></symbol><symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /> <path d="M12 16v-4" /> <path d="M12 8h.01" /></symbol><symbol id="i-chevron-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6" /></symbol><symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></symbol><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></symbol><symbol id="i-move" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20" /> <path d="m15 19-3 3-3-3" /> <path d="m19 9 3 3-3 3" /> <path d="M2 12h20" /> <path d="m5 9-3 3 3 3" /> <path d="m9 5 3-3 3 3" /></symbol><symbol id="i-mouse-pointer-click" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 4.1 12 6" /> <path d="m5.1 8-2.9-.8" /> <path d="m6 12-1.9 2" /> <path d="M7.2 2.2 8 5.1" /> <path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z" /></symbol><symbol id="i-arrow-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14" /> <path d="m19 12-7 7-7-7" /></symbol></svg>
+<header class="mast film-header">
+ <div class="wrap mast-inner">
+  <a href="making.html" class="phone-report">Report</a>
+  <button class="navbtn" id="navbtn" aria-expanded="false" aria-controls="nav">Menu <svg aria-hidden="true"><use href="#i-menu"/></svg></button>
+  <nav id="nav" aria-label="Project">
+   <a href="#watch">Films</a><a href="#moments">Compare</a><a href="#layers">Layers</a><a href="#coin">The ending</a><a href="#disobey">Other ending</a>
+   <a href="making.html" class="nav-cta">Read the report <span aria-hidden="true">↗</span></a>
+  </nav>
+ </div>
+</header>
+<main>
+<section class="cover wrap" id="cover" aria-labelledby="title">
+ <h1 id="title"><img src="lettering.svg" width="555" height="380" alt="One Impossible Mirror" fetchpriority="high"></h1>
+ <figure class="teaser">
+  <svg aria-hidden="true" class="stencil" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+   <defs><clipPath id="folds" clipPathUnits="objectBoundingBox">
+    <!-- The first fold follows the actual edge of the mirror. The narrow panes
+         omit the foreground hand. Each crop shares the same recorded frame. -->
+    <path transform="scale(0.000457875458 0.000617283951)" d="M0 30 446 288 1012 4 1034 1615 442 1268 0 1528Z M1081 258 1584 4 1606 1615 1078 1307Z M1653 258 2156 4 2178 1615 1650 1307Z"/>
+   </clipPath></defs>
+  </svg>
+  <div class="fold" id="fold">
+   <img id="still" src="media/fold.webp" width="1092" height="810" alt="Kenneth stands in the bathroom with a toothbrush. Three reflections face him, in an arena, a kitchen and an artist’s studio." fetchpriority="high">
+   <video id="preview" aria-label="Silent preview. A single swing hits a monster, chops food and scatters paint. The bathroom returns." autoplay muted loop playsinline preload="none" poster="media/fold.webp" disablepictureinpicture disableremoteplayback data-src="media/fold.mp4" data-small="media/fold-small.mp4"></video>
+  </div>
+  <div class="doors" role="group" aria-label="Play an individual film">
+   <a class="door" aria-describedby="advice" data-film="0" href="media/story_battle.mp4"><span>Play Battle</span></a>
+   <a class="door" aria-describedby="advice" data-film="1" href="media/story_kitchen.mp4"><span>Play Kitchen Chaos</span></a>
+   <a class="door" aria-describedby="advice" data-film="2" href="media/story_painter.mp4"><span>Play Painter</span></a>
+  </div>
+ </figure>
+ <div class="pitch">
+  <p>You can switch worlds mid-swing. It’s the same take every time.</p>
+  <div class="start-film">
+   <a id="premiere" href="media/story_battle.mp4" data-film="0" aria-describedby="advice"><svg aria-hidden="true"><use href="#i-play"/></svg>Play the film</a>
+   <a href="#watch" class="pick">Choose a world</a>
+  </div>
+  <p id="advice">46 seconds with sound and brief flashes.</p>
+ </div>
+ <div class="credit">
+  <p>By Axel, Hanif, Kenneth and Sherman</p>
+  <button hidden id="motion" aria-controls="preview"><svg aria-hidden="true"><use href="#i-play"/></svg><span>Play preview</span></button>
+ </div>
+</section>
+<section id="watch" class="cinema" aria-label="Interactive film">
+ <div class="wrap player" id="player" data-mode="one" data-state="A" data-k="0">
+  <div class="choice" id="choice">
+   <div class="choose-row">
+    <h2 id="choice-label">Choose a world</h2>
+    <div class="modes" role="group" aria-label="Picture layout">
+     <button id="m-one" aria-pressed="true"><svg aria-hidden="true"><use href="#i-square"/></svg>One</button>
+     <button id="m-all" aria-pressed="false"><svg aria-hidden="true"><use href="#i-columns-3"/></svg>All three</button>
+    </div>
+   </div>
+   <div class="cards" id="cards" role="group" aria-labelledby="choice-label">
+    <button class="wcard" data-w="0" aria-pressed="true"><img src="media/choice-battle.webp" alt="" draggable="false" width="330" height="190" loading="lazy"><span>Battle</span></button>
+    <button class="wcard" data-w="1" aria-pressed="false"><img src="media/choice-kitchen.webp" alt="" draggable="false" width="330" height="190" loading="lazy"><span>Kitchen Chaos</span></button>
+    <button class="wcard" data-w="2" aria-pressed="false"><img src="media/choice-painter.webp" alt="" draggable="false" width="330" height="190" loading="lazy"><span>Painter</span></button>
+   </div>
+   <div class="status" id="status" role="status" aria-atomic="true">
+    <svg aria-hidden="true"><use id="sticon" href="#i-lock-open"/></svg>
+    <p><strong id="sttitle">Battle selected.</strong> <span id="sttext">Try switching between 20 and 29 seconds.</span></p>
+   </div>
+   <div class="interact">
+    <button id="jump"><svg aria-hidden="true"><use href="#i-skip-forward"/></svg>Skip to switching <span>00:20</span></button>
+    <a href="#moments" class="subtle">Compare frames <span aria-hidden="true">↓</span></a>
+   </div>
+  </div>
+  <div id="deck" class="deck">
+   <div class="projector">
+    <div class="screen" id="screen" role="group" aria-label="Short film. Press Space to play or pause." aria-describedby="shortcuts">
+     <div class="film" id="film">
+      <video id="pv" muted playsinline disablepictureinpicture disableremoteplayback preload="none" aria-label="Three versions of the same bathroom performance" data-src="media/branch3.mp4"></video>
+      <canvas id="fx" aria-hidden="true"></canvas><div id="glass" aria-hidden="true"></div>
+     </div>
+     <div class="start" id="start">
+      <img src="media/poster-battle.webp" alt="In the bathroom mirror, Kenneth in red faces us with a huge green monster over his shoulder." id="startimg" width="810" height="1440" loading="lazy" fetchpriority="low">
+      <button id="bigplay" class="play"><svg aria-hidden="true"><use href="#i-play"/></svg><span id="bigplaylabel">Play<span class="target"> Battle</span></span></button>
+     </div>
+     <div class="panels" aria-hidden="true"><span>Battle</span><span>Kitchen</span><span>Painter</span></div>
+     <div class="cc-line" id="captions" hidden></div>
+     <div class="loading" aria-hidden="true"><i></i></div>
+     <button id="unmute" hidden><svg aria-hidden="true"><use href="#i-volume-2"/></svg>Tap for sound</button>
+     <a id="audio-backup" hidden href="media/story_battle.mp4">Sound unavailable. Open film with audio ↗</a>
+     <div class="endcard" id="endcard" hidden>
+      <p>Another world?</p>
+      <div><button data-w="0">Play Battle</button><button data-w="1">Play Kitchen Chaos</button><button data-w="2">Play Painter</button></div>
+     </div>
+     <div class="drop" aria-hidden="true">Release to switch</div>
+     <div class="fault" hidden id="fault" role="alert"><p id="fault-message"></p><button id="retry">Try again</button><a id="backup" href="media/story_battle.mp4">Open full film</a></div>
+    </div>
+   </div>
+   <div class="controls">
+    <div class="transport">
+     <button id="pp" aria-label="Play"><svg aria-hidden="true"><use href="#i-play"/></svg></button>
+     <button id="re" aria-label="Replay from the start" title="Replay"><svg aria-hidden="true"><use href="#i-rotate-ccw"/></svg></button>
+     <div class="timeline"><div class="rail" aria-hidden="true"><i id="fill"></i></div><input id="sc" type="range" min="0" max="1363" step="1" value="0" aria-label="Position in the film" aria-valuetext="0.0 seconds"></div>
+     <span id="tc" aria-hidden="true">0:00</span>
+     <button id="cc" aria-pressed="false" aria-label="CC, descriptive captions" title="Descriptive captions"><span>CC</span></button>
+     <button id="snd" aria-pressed="true" aria-label="Sound" title="Sound"><svg aria-hidden="true"><use href="#i-volume-2"/></svg></button>
+     <button id="fs" aria-label="Full screen" title="Full screen"><svg aria-hidden="true"><use href="#i-maximize-2"/></svg></button>
+    </div>
+    <div class="pl-fsbar" aria-label="Choose a world in full screen" role="group"><button data-w="0">Battle</button><button data-w="1">Kitchen Chaos</button><button data-w="2">Painter</button></div>
+   </div>
+   <span class="advisory">Includes sound and brief flashes.</span>
+  </div>
+  <audio id="a0" preload="none" src="media/branch_battle.m4a"></audio>
+  <audio id="a1" preload="none" src="media/branch_kitchen.m4a"></audio>
+  <audio id="a2" preload="none" src="media/branch_painter.m4a"></audio>
+ </div>
+ <div class="wrap guide">
+  <p><a href="#top">Back to the preview</a></p>
+  <details id="access">
+   <summary>Film guide &amp; video files</summary>
+   <div class="support">
+    <p>Open a complete 720p film with its original sound mix</p>
+    <nav aria-label="Standalone MP4 films"><a href="media/story_battle.mp4">Battle</a><a href="media/story_kitchen.mp4">Kitchen Chaos</a><a href="media/story_painter.mp4">Painter</a></nav>
+    <p id="shortcuts">With the picture focused, press Space to play or pause and 1, 2 or 3 to choose a world. Use the arrow keys on the timeline to step frames when paused. In the three-panel view, choosing a world selects its sound. On small screens, that view crops to the mirrors.</p>
+    <p>All three stories were made in advance. We put their pictures side by side in one video. A switch shows another third of the same frame. In this player we lower Battle’s louder middle section by 9.5 dB where the browser supports it. <a href="making.html#playback">How it works</a></p>
+    <h2>What happens in the film</h2>
+    <p>The story is told through movement, lettering, room sound, music and effects. The film includes flashes and fast motion. The stills below tell the story without playback.</p>
+    <dl class="transcript">
+     <dt>0–10 s</dt><dd>Kenneth steps up to a bathroom mirror. The glass flickers twice, offering glimpses of a monster. All versions share this opening.</dd>
+     <dt>10–20 s</dt><dd>A menu opens. His finger taps the lowest card, then BEGIN. A ripple spreads. The reflection’s clothes change. The choice holds while the menu is visible.</dd>
+     <dt>20–29 s</dt><dd>He looks over his shoulder, turns and swings. In Battle, a giant called the Plaque King takes damage. In Kitchen Chaos, the burners ignite and ingredients fly toward a pan. In Painter, streaks of color build up on a blank canvas. The score and effects follow the chosen world.</dd>
+     <dt>29–32 s</dt><dd>The monster falls, the dish is complete or the picture is framed. A gold token comes through the glass. The choice holds until the coin drops and the mirror clears.</dd>
+     <dt>32–46 s</dt><dd>The room returns. He looks down, bends and retrieves the real coin. The picture fades.</dd>
+    </dl>
+   </div>
+  </details>
+  <noscript><h2>Choose a film</h2><p>Watch a full film with sound in <a href="media/story_battle.mp4">Battle</a>, <a href="media/story_kitchen.mp4">Kitchen Chaos</a> or <a href="media/story_painter.mp4">Painter</a>. Switching and frame controls require JavaScript.</p></noscript>
+ </div>
+</section>
+<section class="paper moment-section" id="moments" aria-labelledby="moments-title">
+ <div class="wrap">
+  <div class="spread">
+   <h2 id="moments-title">Follow his hand</h2>
+   <p>We put a different card under the same finger in each film. Compare the tap and four other moments with the original take.</p>
+  </div>
+  <div class="beats" role="group" aria-label="Compare one moment across all four pictures">
+   <button data-r="864" aria-pressed="true">Tap <span>13.4 s</span></button>
+   <button data-r="1106" aria-pressed="false">Look <span>21.5 s</span></button>
+   <button data-r="1257" aria-pressed="false">Swing <span>26.5 s</span></button>
+   <button data-r="1325" aria-pressed="false">Reach <span>28.8 s</span></button>
+   <button data-r="1362" aria-pressed="false">Finish <span>30.0 s</span></button>
+  </div>
+  <div class="quartet" id="quartet">
+   <figure><button class="zoom"><img width="680" height="850" loading="lazy" src="media/beats/864-phone.webp" alt="The phone records a real fingertip meeting its reflection."></button><figcaption>Phone recording</figcaption></figure>
+   <figure><button class="zoom"><img width="680" height="850" loading="lazy" src="media/beats/864-battle.webp" alt="The same finger taps Battle."></button><figcaption>Battle</figcaption></figure>
+   <figure><button class="zoom"><img width="680" height="850" loading="lazy" src="media/beats/864-kitchen.webp" alt="The same finger taps Kitchen Chaos."></button><figcaption>Kitchen Chaos</figcaption></figure>
+   <figure><button class="zoom"><img width="680" height="850" loading="lazy" src="media/beats/864-painter.webp" alt="The same finger taps Painter."></button><figcaption>Painter</figcaption></figure>
+  </div>
+  <div class="notes beat-notes">
+   <div aria-live="polite" aria-atomic="true"><p class="time" id="beat-id">Frame 864</p><p id="beat-text">Look at the two fingertips meeting. The tap stays put even as the menu changes around it.</p></div>
+   <button class="inklink" id="go-beat">Inspect in player <span aria-hidden="true">↑</span></button>
+  </div>
+ </div>
+</section>
+<section id="layers" class="paper" aria-labelledby="layers-title">
+ <div class="wrap experiment">
+  <div class="explain">
+   <h2 id="layers-title">Which hand is in front?</h2>
+   <p>The menu has to sit behind Kenneth’s real hand and in front of his reflection. Tap either cutout to see why.</p>
+   <div class="levers" role="group" aria-label="Which people should stay in the picture?">
+    <button aria-pressed="true" id="physical" aria-controls="togi"><b aria-hidden="true"><img src="media/s3_P.jpg" alt="" loading="lazy" width="540" height="960"></b><span><i></i>Real hand</span></button>
+    <button aria-pressed="true" id="reflected" aria-controls="togi"><b aria-hidden="true"><img src="media/s4_R.jpg" alt="" loading="lazy" width="540" height="960"></b><span><i></i>Reflection</span></button>
+   </div>
+   <div class="alt-views" role="group" aria-label="Other versions at the same instant">
+    <button data-alt="s1_recorded" aria-pressed="false">Recording</button>
+    <button data-alt="l_bgsub" aria-pressed="false">Room difference</button>
+    <button data-alt="l_sam" aria-pressed="false">SAM only</button>
+    <button data-alt="s7_final" aria-pressed="true">Both layers</button>
+   </div>
+   <p class="tiny">This experiment uses our earlier Battle menu. Garden and Orchestra were still on the cards.</p>
+   <a href="making.html#separation" class="inklink">How we separated them <span aria-hidden="true">↗</span></a>
+  </div>
+  <figure class="layers-figure">
+   <button class="zoom" id="layer-zoom"><img src="media/s7_final.jpg" loading="lazy" id="togi" alt="The hand is in front of the card, with the reflection behind it." width="540" height="960"></button>
+   <figcaption aria-live="polite" aria-atomic="true"><strong id="layer-title">Both layers</strong> <span id="togt">His fingertip covers the card. The card covers his reflection.</span></figcaption>
+  </figure>
+ </div>
+</section>
+<section id="coin" class="paper" aria-labelledby="coin-title">
+ <div class="wrap experiment coin-exhibit">
+  <div class="explain">
+   <h2 id="coin-title">When does the coin become real?</h2>
+   <p>Someone tossed a coin in from the right. We erased the start of its flight and sent a digital token out through the glass to meet it.</p>
+   <div class="coin-controls">
+    <div class="coin-markers" role="group" aria-label="Key frames of the coin handoff">
+     <button data-coin="1395" aria-pressed="false">Glass</button>
+     <button data-coin="1403" aria-pressed="false">Toss</button>
+     <button data-coin="1408" aria-pressed="true">Last token</button>
+     <button data-coin="1409" aria-pressed="false">Real coin</button>
+     <button data-coin="1414" aria-pressed="false">Return</button>
+    </div>
+    <div class="scrubber">
+     <button id="earlier" aria-label="Previous coin frame">−</button>
+     <input id="coin-range" type="range" min="1395" max="1414" step="1" value="1408" aria-label="Recorded frame of the coin handoff">
+     <button id="later" aria-label="Next coin frame">+</button>
+    </div>
+    <div class="coin-info">
+     <button id="slow"><svg aria-hidden="true"><use href="#i-play"/></svg> <span>Play slowly</span></button>
+     <label><input type="checkbox" checked id="guides"> Show guides</label>
+    </div>
+   </div>
+   <a href="making.html#handoff" class="inklink">How we hid the throw <span aria-hidden="true">↗</span></a>
+  </div>
+  <figure class="coin-figure">
+   <div class="pair-label" aria-hidden="true"><span>Phone</span><span>Battle</span></div>
+   <div class="coin-pair">
+    <img id="coin-still" src="media/coin/1408.webp" width="1080" height="1380" alt="In the phone image at left the real coin is falling. In Battle at right a virtual gold token approaches the same position." loading="lazy">
+    <span id="prop" hidden></span><span id="token" hidden></span>
+   </div>
+   <figcaption aria-live="polite" aria-atomic="true"><strong id="coin-id">Frame 1408</strong> <span id="coin-text">The last digital token is falling toward the path of the real prop. Step forward one frame.</span></figcaption>
+  </figure>
+ </div>
+</section>
+<section class="paper coda" id="disobey" aria-labelledby="coda-title">
+ <div class="wrap experiment">
+  <div class="explain">
+   <h2 id="coda-title">The glance we cut</h2>
+   <p>Our first idea was a reflection with a mind of its own. In this early ending, Kenneth bends for the coin. His reflection stays upright. We borrowed a glance from another second of the same take and ran it backwards.</p>
+   <p>In all three finished films, we let the mirror behave normally again. Picking up the coin felt like an ending. That extra glance felt like the start of another story.</p>
+   <a href="making.html#alternatives" class="inklink">See the attempt to generate a wave <span aria-hidden="true">↗</span></a>
+  </div>
+  <figure>
+   <video controls muted playsinline preload="none" loading="lazy" poster="media/still-poc_side.webp" width="1080" height="960" src="media/poc_side.mp4" aria-label="Silent split-screen of the pickup, recorded on the left and retimed on the right"></video>
+   <figcaption><strong>Six-second study</strong> Left, the original pickup. Right, the borrowed look, then the warrior returns. Silent.</figcaption>
+  </figure>
+ </div>
+</section>
+<section class="invitation" aria-labelledby="invite-title">
+ <div class="wrap">
+  <h2 id="invite-title"><a href="making.html">How we made it <span aria-hidden="true">↗</span></a></h2>
+  <div class="topics"><a href="making.html#separation">Separating the hands</a><a href="making.html#tests">Where the masks failed</a><a href="making.html#worlds">Designing the worlds</a><a href="making.html#generation">Video generation</a><a href="making.html#context">Prior work</a><a href="One-Impossible-Mirror.pdf">Download the PDF</a></div>
+ </div>
+</section>
+</main>
+<footer class="foot"><div class="wrap">
+ <p>One Impossible Mirror <span>UC Berkeley CS180, Fall 2026</span></p>
+ <p>Axel, Hanif, Kenneth and Sherman<br><a href="making.html#team">Team and credits</a></p>
+ <a href="#top">Back to top ↑</a>
+</div></footer>
+<dialog id="lb" aria-label="Enlarged still"><form method="dialog"><button aria-label="Close enlarged still">×</button></form><img id="lbimg" src="mark.svg" alt=""><p id="lbtext"></p></dialog>
+
+</body></html>

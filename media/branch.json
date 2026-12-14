@@ -1,0 +1,149 @@
+{
+ "fps": "30000/1001",
+ "frames": 1364,
+ "first_recorded_frame": 462,
+ "mapping": "output frame o = floor(t*fps); recorded frame r = o + 462; seek to (o+0.5)/fps",
+ "states": {
+  "A shared opening": [
+   462,
+   765
+  ],
+  "B selection and reveal (locked)": [
+   766,
+   1057
+  ],
+  "C game (switching)": [
+   1058,
+   1338
+  ],
+  "D finale and token (locked)": [
+   1339,
+   1413
+  ],
+  "E shared ending": [
+   1414,
+   1825
+  ]
+ },
+ "events": {
+  "mirror opens (variant content begins)": 766,
+  "menu heading": 779,
+  "contact 1 (card)": 864,
+  "contact 2 (BEGIN)": 943,
+  "world opens": [
+   946,
+   964
+  ],
+  "costume sweep": [
+   1024,
+   1050
+  ],
+  "behind him": 1100,
+  "objective": [
+   1104,
+   1178
+  ],
+  "approved world frames begin": 1186,
+  "finale": 1339,
+  "token appears": 1373,
+  "token crosses the glass": 1395,
+  "recorded coin hits the floor": 1412,
+  "identical frames again": 1414
+ },
+ "all_videos_1364_frames_from_t0": true,
+ "files": {
+  "branch3.mp4": {
+   "codec_name": "h264",
+   "width": 1620,
+   "height": 960,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "branch3_mirror.mp4": {
+   "codec_name": "h264",
+   "width": 972,
+   "height": 846,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "story_battle.mp4": {
+   "codec_name": "h264",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "story_kitchen.mp4": {
+   "codec_name": "h264",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "story_painter.mp4": {
+   "codec_name": "h264",
+   "width": 720,
+   "height": 1280,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "branch_battle.m4a": {
+   "codec_name": "aac",
+   "r_frame_rate": "0/0",
+   "start_time": "0.000000",
+   "duration": "45.512104",
+   "nb_read_frames": "2134"
+  },
+  "branch_kitchen.m4a": {
+   "codec_name": "aac",
+   "r_frame_rate": "0/0",
+   "start_time": "0.000000",
+   "duration": "45.512104",
+   "nb_read_frames": "2134"
+  },
+  "branch_painter.m4a": {
+   "codec_name": "aac",
+   "r_frame_rate": "0/0",
+   "start_time": "0.000000",
+   "duration": "45.512104",
+   "nb_read_frames": "2134"
+  },
+  "master battle.mp4": {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "master kitchen.mp4": {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  },
+  "master painter.mp4": {
+   "codec_name": "h264",
+   "width": 1080,
+   "height": 1920,
+   "r_frame_rate": "30000/1001",
+   "start_time": "0.000000",
+   "duration": "45.512133",
+   "nb_read_frames": "1364"
+  }
+ }
+}
